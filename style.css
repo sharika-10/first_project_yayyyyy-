@@ -1,0 +1,17 @@
+body {
+    background-color: blanchedalmond;
+}
+h1{
+    font-size: medium;
+    font-family: cursive fantasy;
+    color: blueviolet;
+}
+p{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    color: crimson;
+}
+img{
+    border: 4px hotpink;
+width: fit-content;
+}
